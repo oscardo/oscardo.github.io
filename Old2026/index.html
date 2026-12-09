@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!-- Basic -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">   
+   
+    <!-- Mobile Metas -->
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+ 
+     <!-- Site Metas -->
+    <title>Oscardo 👨🏻‍🚀🇨🇴🖥️😀</title>
+    <meta name="keywords" content="Colombia, Oscardo, developer, C#, C++, C">
+    <meta name="description" content="Website for Oscardo">
+    <meta name="author" content="Oscar Eduardo Ortiz Pinzón">
+
+    <!-- google SEO -->
+    <meta name="google-site-verification" content="PZiRMlovaJwKkfM7ZY13c87A1SGhffh0-8lPPupWuhc" />
+    
+    <!-- Site Icons -->
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Site CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/custom.css">
+    <!-- flags CSS -->
+    <link rel="stylesheet" href="css/flags.css">
+
+	<script src="js/modernizr.js"></script> <!-- Modernizr -->
+
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+    <script>
+        (function() {
+            emailjs.init("W4fr_nrgBJy8iu52N"); // Reemplaza con tu User ID de EmailJS
+        })();
+    </script>
+</head>
+<body id="page-top" class="politics_version">
+
+    <!-- LOADER -->
+    <div id="preloader">
+        <div id="main-ld">
+			<div id="loader"></div>  
+		</div>
+    </div><!-- end loader -->
+    <!-- END LOADER -->
+	
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand js-scroll-trigger" href="#page-top">
+			<img class="img-fluid" src="images/logo.png" />
+		</a>
+        <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+          Menu
+          <i class="fa fa-bars"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+          <ul class="navbar-nav text-uppercase ml-auto">
+            <li class="nav-item">
+              <a class="nav-link js-scroll-trigger active" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link js-scroll-trigger" href="#about">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link js-scroll-trigger" href="#services">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link js-scroll-trigger" href="#portfolio">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link js-scroll-trigger" href="#testimonials">Experience</a>
+            </li>
+        	<!-- 
+            <li class="nav-item">
+              <a class="nav-link js-scroll-trigger" href="#blog">Blog</a>
+            </li>
+            -->
+			<li class="nav-item">
+              <a class="nav-link js-scroll-trigger" href="#contact">Contact Us</a>
+            </li>
+
+            <select id="country-select">
+                <option value=""></option>
+                <option value="usa">&#x1F1FA;&#x1F1F8;</option>
+                <option value="colombia">&#x1F1E8;&#x1F1F4;</option>
+                <option value="brazil">&#x1F1E7;&#x1F1F7;</option>
+            </select>
+
+          </ul>
+        </div>
+      </div>
+    </nav>
+	
+	<section id="home" class="main-banner parallaxie" style="background: url('uploads/banner-01.jpg')">
+		<div class="heading">
+			<h1>hello i'm OscardO</h1>
+			<p>this is my first website in english, to be welcome here, <br>I'm a Colombian man that be believe in this, <br>what dreams awake and has faith.</p>
+			<h3 class="cd-headline clip is-full-width">
+				<span>Oscardo Knows: </span>
+				<span class="cd-words-wrapper">
+					<b class="is-visible">Web Developer ✅</b>
+					<b>Web Design 🌆</b>
+					<b>Angular, Visual Basic .Net, C# 📐</b>
+                    <b>Visual Basic 6, Java, Python 🐍</b>
+                    <b>Oracle, Sql Server, OpenCV 🧾</b>
+					<b>Business Intelligence with Microsoft⚙️</b>
+                    <b>SharePoint 2013, Project Server.⚖️</b>
+                    <b>Photographer 📸, Cyclist 🚵, Swimmer 🏊‍♂️, Reader 🤓</b>
+                    <b>Twiter: @Oscardo 🤓Ⓜ️</b>
+                    <b>Be Human &#x1f916; &#x1fac2;</b>
+				</span>
+			</h3>
+		</div>
+	</section>
+
+	<svg id="clouds" class="hidden-xs" xmlns="http://www.w3.org/2000/svg" version="1.1" width="100%" height="100" viewBox="0 0 85 100" preserveAspectRatio="none">
+        <path d="M-5 100 Q 0 20 5 100 Z
+            M0 100 Q 5 0 10 100
+            M5 100 Q 10 30 15 100
+            M10 100 Q 15 10 20 100
+            M15 100 Q 20 30 25 100
+            M20 100 Q 25 -10 30 100
+            M25 100 Q 30 10 35 100
+            M30 100 Q 35 30 40 100
+            M35 100 Q 40 10 45 100
+            M40 100 Q 45 50 50 100
+            M45 100 Q 50 20 55 100
+            M50 100 Q 55 40 60 100
+            M55 100 Q 60 60 65 100
+            M60 100 Q 65 50 70 100
+            M65 100 Q 70 20 75 100
+            M70 100 Q 75 45 80 100
+            M75 100 Q 80 30 85 100
+            M80 100 Q 85 20 90 100
+            M85 100 Q 90 50 95 100
+            M90 100 Q 95 25 100 100
+            M95 100 Q 100 15 105 100 Z">
+        </path>
+    </svg>
+
+    <div id="about" class="section wb">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="message-box">                        
+                        <h2>About Oscardo - Oscar Eduardo Ortiz Pinzón.</h2>
+                        <p style="text-align: justify;"> Software Developer with 18 years of experience with different technologies now focused on Microsoft Framework .Net in all management, processes, and software development, where the improvement, automation, and optimization of technologies in any area, whether technical, operational or administrative, have formed me as an integral professional. I stand out for being proactive, responsible, willing, and committed to meeting challenging goals in the design and implementation of IT projects. </p>
+						<p style="text-align: justify;">This is get out of LinkedIn, but a more person that profile de LkIn you need knows me! welcome!!</p>
+                        
+                        <table>
+                            <tr>
+                                <td>
+                                    <a target="_blank" href="../../CV/CV2025En.pdf" class="sim-btn btn-hover-new" data-text="Download CV ENGLISH"><span>Download CV English</span></a>
+                                </td>
+                                <td>
+                                    <a target="_blank" href="../../CV/CV2025Es.pdf" class="sim-btn btn-hover-new" data-text="Download CV ESPAÑOL"><span>Download CV Español</span></a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a target="_blank" href="../../CV/CV2025En_Extended.pdf" class="sim-btn btn-hover-new" data-text="Download CV ENGLISH"><span>CV English Complete</span></a>
+                                </td>
+                                <td>
+                                    <a target="_blank" href="../../CV/CV2025Es_Extended.pdf" class="sim-btn btn-hover-new" data-text="Download CV ESPAÑOL"><span>CV Español Complete</span></a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <a target="_blank" href="../../CV/OrtizPinzonCVpt.pdf" class="sim-btn btn-hover-new" data-text="Download CV PORTUGUES"><span>Download CV Portugues</span></a>
+                                </td>
+                                <td>
+                                    <a target="_blank" href="../../CV/OrtizPinzonCoverLetter.pdf" class="sim-btn btn-hover-new" data-text="Cover Letter"><span>Cover Letter (English)</span></a>
+                                </td>
+                            </tr>
+                        </table>
+                        
+                    </div><!--sin pruebas-->
+                </div><!-- end col -->
+
+                <div class="col-md-6">
+                    <div class="right-box-pro wow fadeIn">
+                        <img src="uploads/about_04.jpg" alt="" class="img-fluid img-rounded">
+                    </div><!-- end media -->
+                </div><!-- end col -->
+            </div><!-- end row -->
+        </div><!-- end container -->
+    </div><!-- end section -->
+	
+    <div id="services" class="section lb">
+        <div class="container">
+            <div class="section-title text-left">
+                <h3>Services</h3>
+                <p style="text-align: justify;">I'm software developer when many years, may collaborate in distinct services or products, in those are in their proyects: </p>
+            </div><!-- end title -->
+
+            <div class="row">
+				<div class="col-md-4">
+                    <div class="services-inner-box">
+						<div class="ser-icon">
+							<i class="flaticon-seo"></i>
+						</div>
+						<h2>Web Development</h2>
+						<p style="text-align: justify;">Is a challenging but rewarding career, You will need to gather requirements from the client. This includes understanding what the client wants the website to do and how they want it to look.</p>
+					</div>
+                </div><!-- end col -->
+                <div class="col-md-4">
+                    <div class="services-inner-box">
+						<div class="ser-icon">
+							<i class="flaticon-development"></i>
+						</div>
+						<h2>Back-end development</h2>
+						<p style="text-align: justify;">You will work on the server-side of the website, which is what powers the website and makes it work. This includes programming languages like C#, C++, Visual Basic .net and Python.</p>
+					</div>
+                </div><!-- end col -->
+				<div class="col-md-4">
+                    <div class="services-inner-box">
+						<div class="ser-icon">
+							<i class="flaticon-process"></i>
+						</div>
+						<h2>Cloud Development</h2>
+						<p style="text-align: justify;">Websites are easier to maintain than traditional websites, because the cloud provider takes care of the underlying infrastructure. This frees up your time so you can focus on developing your website.</p>
+					</div>
+                </div><!-- end col -->
+				<div class="col-md-4">
+                    <div class="services-inner-box">
+						<div class="ser-icon">
+							<i class="flaticon-discuss-issue"></i>
+						</div>
+						<h2>Support</h2>
+						<p style="text-align: justify;">Do you need help with your website? We offer 24/7 support, from troubleshooting to feature requests.</p>
+					</div>
+                </div><!-- end col -->
+				<div class="col-md-4">
+                    <div class="services-inner-box">
+						<div class="ser-icon">
+							<i class="flaticon-idea"></i>
+						</div>
+						<h2>Web Idea</h2>
+						<p style="text-align: justify;">Have a web idea? Share it with us! We're always looking for new and innovative ideas to help our clients or Need help with your web development? We can help!</p>
+					</div>
+                </div><!-- end col -->
+				<div class="col-md-4">
+                    <div class="services-inner-box">
+						<div class="ser-icon">
+							<i class="flaticon-idea-1"></i>
+						</div>
+						<h2>Graphic Design</h2>
+						<p style="text-align: justify;">Want to improve your website's design? We can help! We have a team of experienced web designers who can help you create a website that is both beautiful and functional.</p>
+					</div>
+                </div><!-- end col -->
+            </div><!-- end row -->
+        </div><!-- end container -->
+    </div><!-- end section -->
+	
+	<div id="portfolio" class="section lb">
+		<div class="container">
+			<div class="section-title text-left">
+                <h3>Portfolio</h3>
+                <p style="text-align: justify;">Is a valuable tool that can help you to showcase your skills and abilities. Your portfolio should focus on a specific area of your work, this will help potential employers, clients, or collaborators to quickly understand what you do and what you are good at.</p>
+            </div><!-- end title -->
+			
+			<div class="gallery-menu row">
+				<div class="col-md-12">
+					<div class="button-group filter-button-group text-left">
+						<button class="active" data-filter="*">All</button>
+						<button data-filter=".gal_a">Web Development</button>
+						<button data-filter=".gal_b">Creative Design</button>
+						<button data-filter=".gal_c">Graphic Design</button>
+					</div>
+				</div>
+			</div>
+			
+			<div class="gallery-list row">
+				<div class="col-md-4 col-sm-6 gallery-grid gal_a gal_b">
+					<div class="gallery-single fix">
+						<img src="uploads/gallery_img-01.jpg" class="img-fluid" alt="Image">
+						<div class="img-overlay">
+							<a href="uploads/gallery_img-01.jpg" data-rel="prettyPhoto[gal]" class="hoverbutton global-radius"><i class="fa fa-picture-o"></i></a>
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-md-4 col-sm-6 gallery-grid gal_c gal_b">
+					<div class="gallery-single fix">
+						<img src="uploads/gallery_img-02.jpg" class="img-fluid" alt="Image">
+						<div class="img-overlay">
+							<a href="uploads/gallery_img-02.jpg" data-rel="prettyPhoto[gal]" class="hoverbutton global-radius"><i class="fa fa-picture-o"></i></a>
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-md-4 col-sm-6 gallery-grid gal_a gal_c">
+					<div class="gallery-single fix">
+						<img src="uploads/gallery_img-03.jpg" class="img-fluid" alt="Image">
+						<div class="img-overlay">
+							<a href="uploads/gallery_img-03.jpg" data-rel="prettyPhoto[gal]" class="hoverbutton global-radius"><i class="fa fa-picture-o"></i></a>
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-md-4 col-sm-6 gallery-grid gal_b gal_a">
+					<div class="gallery-single fix">
+						<img src="uploads/gallery_img-04.jpg" class="img-fluid" alt="Image">
+						<div class="img-overlay">
+							<a href="uploads/gallery_img-04.jpg" data-rel="prettyPhoto[gal]" class="hoverbutton global-radius"><i class="fa fa-picture-o"></i></a>
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-md-4 col-sm-6 gallery-grid gal_a gal_c">
+					<div class="gallery-single fix">
+						<img src="uploads/gallery_img-05.jpg" class="img-fluid" alt="Image">
+						<div class="img-overlay">
+							<a href="uploads/gallery_img-05.jpg" data-rel="prettyPhoto[gal]" class="hoverbutton global-radius"><i class="fa fa-picture-o"></i></a>
+						</div>
+					</div>
+				</div>
+				
+				<div class="col-md-4 col-sm-6 gallery-grid gal_c gal_a">
+					<div class="gallery-single fix">
+						<img src="uploads/gallery_img-06.jpg" class="img-fluid" alt="Image">
+						<div class="img-overlay">
+							<a href="uploads/gallery_img-06.jpg" data-rel="prettyPhoto[gal]" class="hoverbutton global-radius"><i class="fa fa-picture-o"></i></a>
+						</div>
+					</div>
+				</div>
+			</div>
+			</div>
+		</div>
+	</div>
+	
+	 <div id="testimonials" class="section wb">
+        <div class="container">
+            <div class="section-title text-left">
+                <h3>Experience</h3>
+                <p>We thanks for all our awesome experience! There are hundreds of our happy customers, company or software factory!</p>
+            </div><!-- end title -->
+
+            <div class="row">
+                <div class="col-md-12 col-sm-12">
+                    <div class="testi-carousel owl-carousel owl-theme">
+                        <div class="testimonial clearfix">
+                            <div class="desc">
+                                <h3><i class="fa fa-quote-left"></i>GlobalHitss - Claro Colombia, Standard Developer — June, 2019-Present </h3>
+                                <p class="lead" style="text-align: justify;">Worked in Claro Colombia's business Core that maximized and optimized the different sales channels for cellular phone and local telephony for all commercial agents within this important telecommunications company. This business core is being implemented in more than 5,000 call centers throughout the country using the latest technologies. </p>
+                            </div>
+                            <div class="testi-meta">
+                                <!-- <img src="uploads/testi_01.png" alt="" class="img-fluid alignleft">
+                                <h4>James Fernando <small>- Manager of Racer</small></h4> -->
+                            </div>
+                            <!-- end testi-meta -->
+                        </div>
+                        <!-- end testimonial -->
+
+                        <div class="testimonial clearfix">
+                            <div class="desc">
+                                <h3><i class="fa fa-quote-left"></i>Corporación Universitaria Republicana, Part-time Teacher – January 2020-December 2020</h3>
+                                <p class="lead" style="text-align: justify;">I was in charge of the basic subjects of programming principles or algorithms to more advanced courses of deepening (II, III, IV) to which I obtained recognition by an I International Symposium for different applications using CV (Computer Face Recognition).</p>
+                            </div>
+                            <div class="testi-meta">
+                                <!-- <img src="uploads/testi_02.png" alt="" class="img-fluid alignleft">
+                                <h4>Jacques Philips <small>- Designer</small></h4> -->
+                            </div>
+                            <!-- end testi-meta -->
+                        </div>
+                        <!-- end testimonial -->
+
+                        <div class="testimonial clearfix">
+                            <div class="desc">
+                                <h3><i class="fa fa-quote-left"></i>IT Consultancy, Developer for Banco Agrario de Colombia — June, 2018- February, 2019</h3>
+                                <p class="lead" style="text-align: justify;">I accompanied throughout the development of the integration and maintenance between Cobis (Core Banking) and Banco Agrario de Colombia, in the modules of Portfolio, Credit, and ATM (Automated Teller Machines), the developments are for the entire back end and the technologies associated with it for about 3,000 points of sale, ATM.</p>
+                            </div>
+                            <div class="testi-meta">
+                                <!-- <img src="uploads/testi_03.png" alt="" class="img-fluid alignleft">
+                                <h4>Venanda Mercy <small>- Newyork City</small></h4> -->
+                            </div>
+                            <!-- end testi-meta -->
+                        </div>
+                        <!-- end testimonial -->
+                        <div class="testimonial clearfix">
+                            <div class="desc">
+                                <h3><i class="fa fa-quote-left"></i>Controles Empresariales, Microsoft Technology Consultant — February, 2017- June, 2018</h3>
+                                <p class="lead" style="text-align: justify;">I led within the ARN (Agency for Reincorporation and Normalization) office attached to the Presidency of the Republic of Colombia, the whole issue of Intranet and Internet of the entity concerning software development and trained about 30 offices across the country in the use of associated technologies.</p>
+                            </div>
+                            <div class="testi-meta">
+                                <!-- <img src="uploads/testi_01.png" alt="" class="img-fluid alignleft">
+                                <h4>James Fernando <small>- Manager of Racer</small></h4> -->
+                            </div>
+                            <!-- end testi-meta -->
+                        </div>
+                        <!-- end testimonial -->
+
+                        <div class="testimonial clearfix">
+                            <div class="desc">
+                                <h3><i class="fa fa-quote-left"></i>Programming Languages</h3>
+                                <p class="lead" style="text-align: justify;"> Visual Basic 6 (Advanced); Visual Basic .Net (Advanced); C#, (Advanced); C++, (Intermediate); C; Javascript; PHP; Python; OpenCV</p>
+                            </div>
+                            <div class="testi-meta">
+                                <!-- <img src="uploads/testi_02.png" alt="" class="img-fluid alignleft">
+                                <h4>Jacques Philips <small>- Designer</small></h4> -->
+                            </div>
+                            <!-- end testi-meta -->
+                        </div>
+                        <!-- end testimonial -->
+
+                        <div class="testimonial clearfix">
+                            <div class="desc">
+                                <h3><i class="fa fa-quote-left"></i>Databases</h3>
+                                <p class="lead" style="text-align: justify;"> SQL Server, Oracle, Azure SQL, NoSql, MongoDB.</p>
+                            </div>
+                            <div class="testi-meta">
+                                <!-- <img src="uploads/testi_03.png" alt="" class="img-fluid alignleft">
+                                <h4>Venanda Mercy <small>- Newyork City</small></h4> -->
+                            </div>
+                            <!-- end testi-meta -->
+                        </div><!-- end testimonial -->
+
+                        <div class="testimonial clearfix">
+                            <div class="desc">
+                                <h3><i class="fa fa-quote-left"></i>Languages</h3>
+                                <p class="lead" style="text-align: justify;"> English (Intermediate), portugués (Fluent), italiano (Basic) y español (Native).</p>
+                            </div>
+                            <div class="testi-meta">
+                                <!-- <img src="uploads/testi_03.png" alt="" class="img-fluid alignleft">
+                                <h4><small></small></h4> -->
+                            </div>
+                            <!-- end testi-meta -->
+                        </div><!-- end testimonial -->
+
+                        <div class="testimonial clearfix">
+                            <div class="desc">
+                                <h3><i class="fa fa-quote-left"></i>International Certifications</h3>
+                                <p class="lead" style="text-align: justify;">RPA Infrastructure UIPath, RPA Solution Architect UIPath. ITIL Foundationv3, SharePoint 2007/2010. </p>
+                            </div>
+                            <div class="testi-meta">
+                                <!-- <img src="uploads/testi_03.png" alt="" class="img-fluid alignleft">
+                                <h4><small></small></h4> -->
+                            </div>
+                            <!-- end testi-meta -->
+                        </div><!-- end testimonial -->
+
+                        <div class="testimonial clearfix">
+                            <div class="desc">
+                                <h3><i class="fa fa-quote-left"></i>Frameworks and tools</h3>
+                                <p class="lead" style="text-align: justify;">Angular, Azure, UIPath, Word, Excel, SharePoint 2003/2007/2010/2013, Unity, Android, RPA Infrastructure UIPath, RPA Solution Architect UIPath. ITIL Foundationv3, SharePoint 2007/2010. </p>
+                            </div>
+                            <div class="testi-meta">
+                                <!-- <img src="uploads/testi_03.png" alt="" class="img-fluid alignleft">
+                                <h4><small></small></h4> -->
+                            </div>
+                            <!-- end testi-meta -->
+                        </div><!-- end testimonial -->
+
+                    </div><!-- end carousel -->
+                </div><!-- end col -->
+            </div><!-- end row -->
+        </div><!-- end container -->
+    </div><!-- end section -->
+	
+    <div id="contact" class="section db">
+        <div class="container">
+            <div class="section-title text-left">
+                <h3>Contact me</h3>
+                <p>If you need know more, write me a message, for suggest, congrats, f*ck comment, or any words this is way</p>
+            </div>
+
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="contact_form">
+                        <div id="message"></div>
+                        <!-- <form id="gform" name="gform" enctype="text/plain" target="_blank" action="https://docs.google.com/forms/d/e/1FAIpQLSeNpE1eRbnuQ5hssS8ci5oW7b_7CRORnWi0ajVPao3Ew9pp9Q/viewform?usp=sf_link"> -->
+                        <form id="gform" name="gform"> 
+							<div class="row">
+								<div class="col-md-6">
+									<div class="form-group">
+										<!-- <input class="form-control" id="name" name="name" type="text" placeholder="Your Name" required="required" data-validation-required-message="Please enter your name."> -->
+                                        <input class="form-control" id="oscardo_name" type="text" placeholder="Your Name" required>
+										<p class="help-block text-danger"></p>
+									</div>
+									<div class="form-group">
+										<!-- <input class="form-control" id="email" name="email" type="email" placeholder="Your Email" required="required" data-validation-required-message="Please enter your email address."> -->
+                                        <input class="form-control" id="oscardo_email" type="email" placeholder="Your Email" required>                       
+										<p class="help-block text-danger"></p>
+									</div>
+									<div class="form-group">
+										<!-- <input class="form-control" id="tel" name="tel" type="tel" placeholder="Your Phone" required="required" data-validation-required-message="Please enter your phone number."> -->
+                                        <input class="form-control" id="oscardo_phone" type="tel" placeholder="Your Phone">
+										<p class="help-block text-danger"></p>
+									</div>
+								</div>
+								<div class="col-md-6">
+									<div class="form-group">
+										<!-- <textarea class="form-control" id="entry.819726116" name="entry.819726116" placeholder="Your Message" required="required" data-validation-required-message="Please enter a message."></textarea> -->
+                                        <textarea class="form-control" id="oscardo_message" placeholder="Your Message" required></textarea>
+										<p class="help-block text-danger"></p>
+									</div>
+								</div>
+								<div class="clearfix"></div>
+								<div class="col-lg-12 text-center">
+									<div id="success"></div>
+									<!-- <button data-target="_blank" id="sendMessageButton" class="sim-btn btn-hover-new" data-text="Send Message" type="submit">Send Message</button> -->
+                                    <button id="sendMessageButton" class="sim-btn btn-hover-new" type="submit">Send Message</button>
+								</div>
+							</div>
+						</form>
+
+                    </div>
+                    
+                    <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;" onload="if(submitted) {}"></iframe>
+
+                 </div> <!-- end col -->
+             </div> <!-- end row -->
+
+        </div><!-- end container -->
+    </div><!-- end section -->
+
+    <div class="copyrights">
+        <div class="container">
+            <div class="footer-distributed">
+                <div class="footer-left">
+                    <p class="footer-links">
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#services">Services</a>
+                        <a href="#portfolio">Portfolio</a>
+                        <a href="#testimonials">Experience</a>
+                        <!-- <a href="#blog">Blog</a> -->
+                        <a href="#contact">Contact me</a>
+                    </p>
+                    <p class="footer-company-name">All Rights Reserved. <a>1983-</a><a id="yearAc"></a> Un total de: <a id="diasAc"></a>
+                    <br>Design By : <a target="_blank" href="https://html.design/">html design</a></p>
+                </div>
+            </div>
+        </div><!-- end container -->
+    </div><!-- end copyrights -->
+
+    <a href="#" id="scroll-to-top" class="dmtop global-radius"><i class="fa fa-angle-up"></i></a>
+
+    <script>
+        var year = new Date().getFullYear();
+        document.getElementById('yearAc').textContent = year;
+
+        // Definir las dos fechas
+        // Definir las dos fechas con la zona horaria ajustada
+        var fecha1 = new Date('1983-11-03T16:00:00-05:00'); // -5 GMT
+        var fecha2 = new Date(); // -5 GMT
+
+        // Calcular la diferencia en milisegundos
+        var diferenciaEnMilisegundos = fecha2 - fecha1;
+
+        // Calcular días, horas, minutos y segundos
+        var segundos = Math.floor(diferenciaEnMilisegundos / 1000);
+        var minutos = Math.floor(segundos / 60);
+        var horas = Math.floor(minutos / 60);
+        var dias = Math.floor(horas / 24);
+
+        segundos %= 60;
+        minutos %= 60;
+        horas %= 24;
+
+        // Mostrar la diferencia
+        console.log(`${dias} días, ${horas} horas, ${minutos} minutos y ${segundos} segundos.`);
+        var resultado = `${dias} días, ${horas} horas, ${minutos} minutos y ${segundos} segundos.`;
+        document.getElementById('diasAc').textContent = resultado;
+    </script>
+
+    <!-- ALL JS FILES -->
+    <script src="js/all.js"></script>
+	<!-- Camera Slider -->
+	<script src="js/jquery.mobile.customized.min.js"></script>
+	<script src="js/jquery.easing.1.3.js"></script> 
+	<script src="js/parallaxie.js"></script>
+	<script src="js/headline.js"></script>
+	<!-- Contact form JavaScript -->
+    <script src="js/jqBootstrapValidation.js"></script>
+    <script src="js/contact_me.js"></script>
+    <!-- ALL PLUGINS -->
+    <script src="js/custom.js"></script>
+    <script src="js/jquery.vide.js"></script>
+
+    <script>
+    $(document).ready(function() {
+      // Selector de cambio
+      $('#country-select').change(function() {
+        var selectedCountry = $(this).val();
+        
+        // Redirigir a la página relacionada con el país seleccionado
+        if (selectedCountry === 'colombia') {
+          window.location.href = 'index-es.html';
+        } else if (selectedCountry === 'usa') {
+          window.location.href = 'index.html';
+        } else if (selectedCountry === 'brazil') {
+          window.location.href = 'index-br.html';
+        }
+      });
+    });
+    </script>
+
+
+    <script>
+        document.getElementById('gform').addEventListener('submit', function(event) {
+        event.preventDefault(); // Evita que el formulario se envíe por defecto
+    
+        // Captura los valores del formulario
+        let templateParams = {
+            name: document.getElementById('oscardo_name').value,
+            email: document.getElementById('oscardo_email').value,
+            phone: document.getElementById('oscardo_phone').value,
+            message: document.getElementById('oscardo_message').value
+        };
+    
+        // Envía el correo a través de EmailJS
+        emailjs.send("Gmail", "template_d7xwjaf", templateParams)
+            .then(function(response) {
+                alert("Mensaje enviado con éxito!");
+                document.getElementById('gform').reset(); // Limpia el formulario
+            }, function(error) {
+                alert("Error al enviar el mensaje: " + JSON.stringify(error));
+            });
+    });
+    </script>
+
+</body>
+</html>

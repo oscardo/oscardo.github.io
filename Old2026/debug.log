@@ -1,0 +1,2 @@
+[1209/104821.489:WARNING:net\dns\dns_config_service_win.cc:607] Failed to read DnsConfig.
+[1209/104821.515:ERROR:ui\gl\direct_composition_support.cc:252] GetGpuDriverOverlayInfo: Failed to retrieve video device

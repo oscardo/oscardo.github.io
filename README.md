@@ -1,6 +1,12 @@
-# About Oscardo - Oscar Eduardo Ortiz Pinzón
-**Software Developer** with 18 years of experience, currently focused on the **Microsoft .NET Framework**.
-I'm passionate about managing, developing, and optimizing software, always seeking to improve and automate processes across technical, operational, and administrative areas. 
-This diverse experience has equipped me to be a well-rounded and adaptable professional. 
-I'm known for being proactive, responsible, eager to learn, and committed to achieving challenging goals in IT project design and implementation.
-**Welcome!**
+# OscardO — Oscar Eduardo Ortiz Pinzón
+
+Sitio web personal y corporativo de **Oscar Eduardo Ortiz Pinzón (`OscardO`)** — **CEO de NairuSoft S.A.S.** y **Arquitecto Freelancer Senior** (Full-Stack, IA Aplicada, Automatización RPA y Cloud DevOps).
+
+- **Sitio en producción:** [https://oscardo.github.io](https://oscardo.github.io)
+- **Idiomas soportados:** Español (`?lang=es`), Inglés (`?lang=en`) y Portugués (`?lang=pt`)
+- **Estructura raíz:**
+  - `index.html` — Página principal (Split Executive Studio)
+  - `assets/css/styles.css` — Hoja de estilos autohospedada sin dependencias externas
+  - `assets/js/data.js` y `assets/js/site.js` — Contenido trilingüe e interactividad segura sin `innerHTML`
+  - `assets/img/` — Retrato e iconos locales
+  - `CV/` — Hojas de vida en PDF (`CV2027ES.pdf`, `CV2027_EN.pdf`, `CV2027_ES_ATS.pdf`, `CV2027EN_ATS.pdf`, `OrtizPinzonCVpt.pdf`) y cartas de presentación en Word (`OrtizPinzonCoverLetter_ES.docx`, `OrtizPinzonCoverLetter_EN.docx`)
