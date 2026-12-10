@@ -1,0 +1,4 @@
+# Ignore files for Gemini
+gemini.md
+# forder hide 
+.agents/*
